@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caixinha de livros</title>
+
+    <style>
+        .imagem-centralizada {
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .texto-centralizado{
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .alinhado-esquerda {
+            text-align: left;
+            margin-left: auto;
+            margin-right: auto;
+        }
+          body {
+            background-color: beige
+          }
+
+    
+    </style>
+</head>
+<body>
+    
+    <header>
+         <img class="imagem-centralizada" src="arquivos/Logo.jpeg" width="310" height="210" alt="Logo">
+        
+    <h2 style="color: black; text-shadow: 28px;text-align: center;   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;"> <i>LER TRANSFORMA SONHOS EM REALIDADES</i></h2>
+</header>
+    
+    <p style="font-size: small; color: black;   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+        A <b>leitura</b> é uma atividade complexa que vai muito além da simples decodificação</b> de símbolos gráficos; é um <b>exercício poderoso</b> para o cérebro humano. Ao envolver imaginação, mentalização e antecipação, a prática regular da leitura estimula o raciocínio, fortalece as conexões neurais e aprimora a memória e a concentração. Funciona como um treino cognitivo que pode, inclusive, ajudar a prevenir doenças neurodegenerativas a longo prazo, como sugerido por estudos que associam baixa escolaridade e falta de leitura a um maior risco de certas condições.
+    </p>
+    <div>
+        <fieldset>
+            <legend style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: brown; font-size: medium;">Qual é o seu gênero de leitura favorito</legend>
+            <label style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: brown;"><input required type="radio" name="assunto" id="Romance;">Romance</label>
+            <label style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: brown;">
+                <input required type="radio" name="assunto" id="ficção cientifica"> Ficção Científica
+            </label>
+            <label style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: brown;">
+                <input required type="radio" name="assunto" id="comedia">Comédia 
+            </label>
+            <label style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: brown;">
+                <input required type="radio" name="assunto" id="autoajuda">Auto ajuda
+            </label>
+            <label style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: brown;">
+                <input required type="radio" name="outro" id="outro">Outro
+            </label>
+            
+        </fieldset>
+    </div>
+
+    <p style=" font-size: small; color: black;  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;"> Um dos maiores benefícios da leitura é a sua capacidade de nos transportar para realidades diferentes e expandir nossos horizontes. Livros são portais que nos conectam a culturas, épocas e perspetivas de vida distintas da nossa, aumentando nossa bagagem de experiências e conhecimentos. Essa imersão em narrativas e informações diversas não só enriquece nosso repertório, mas também aprimora a interpretação do mundo, estimula a linguagem oral e amplia nossa capacidade criativa e o senso crítico. É essa ponte entre o indivíduo e o mundo que contribui para a formação de um cidadão mais civilizado e consciente.</p>
+
+    <img class="imagem-centralizada" src="arquivos/leitura.jpg"  width="210" height="310" alt="">
+
+    <p style="font-size: small; color:black;  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+       Os livros possuem um poder transformador inegável, capazes de ressignificar sociedades, interações e atitudes pessoais. Não importa o género — ficção, biografia ou autoajuda —, a leitura tem o potencial de inspirar mudanças e impulsionar o crescimento pessoal e profissional. Ao construir narrativas e educar pessoas, a literatura nos oferece novas lentes para enxergar a nós mesmos e ao mundo, tornando-nos mais flexíveis para argumentar e comunicar. Como afirmou Paulo Freire, a "leitura do mundo precede a leitura da palavra", e é essa compreensão crítica do ato de ler que nos permite interpretar e intervir na realidade ao nosso redor.
+    </p>
+
+    <p style="font-size: small; color: black;  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Além do desenvolvimento intelectual, a leitura é uma das ferramentas mais potentes para a construção da empatia. Ao mergulharmos em histórias e acompanharmos as jornadas, os medos e as alegrias de personagens (reais ou fictícios), somos forçados a sair do nosso próprio ponto de vista e a considerar perspetivas alheias. Esse exercício de alteridade fortalece nossa capacidade de nos colocarmos no lugar do outro, melhorando nossos relacionamentos interpessoais e nossa compreensão da complexidade humana. A literatura, nesse sentido, não é apenas um ato solitário, mas um profundo ato de conexão social e emocional.</p>
+
+    <img class="imagem-centralizada" src="arquivos/transferir.jpg" width="210" height="310" alt="">
+
+    <H3 style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;"> Deixe seu comentário</H3>
+    <form action="">
+        <div>
+            <label style="font-size: small;" for="nome">Nome</label>
+            <input required type="nome" name="nome" id="nome">
+        </div>
+        <div>
+            <label style="font-size: small;" for="email">Email</label>
+            <input required type="email" name="email" id="email">
+        </div>
+        <div>
+            <label style="font-size: small;" for="mensagem">Comentário</label>
+            <textarea required name="mensagem" id="mensagem"></textarea>
+        </div>
+        <div>
+            <button style="font-size: small;" type="enviar">Enviar</button>
+            <button style="font-size: small;" type="reset">Limpar</button>
+        </div>
+    </form>
+
+
+<footer>
+<div style="text-align: center; font-size: small; color: black; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+    <p>Leia sem moderação; abuse do conhecemento!</p>
+    <a href="https://contate.me/5588988378842" style="color: rgb(24, 65, 101);" >Contato</a>
+    <a href="https://www.instagram.com/_rafa.el_alves/" style="color: rgb(24, 65, 101);" >Instagram</a>
+    <a href="https://www.facebook.com/rafael.alves.844095" style="color: rgb(24, 65, 101)" > Facebook</a>
+
+
+</div>
+</footer>
+</body>
+</html>
